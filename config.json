@@ -1,0 +1,49 @@
+{
+  "update_hz": 250,
+  "hotkey_toggle": "f8",
+  "hotkey_switch": "f9",
+  "keyboard_name": "NuPhy",
+
+  "profiles": {
+    "onfoot": {
+      "type": "onfoot",
+      "keys": { "forward": "w", "back": "s", "left": "a", "right": "d" },
+      "deadzone": 0.08,
+      "maxzone": 0.92,
+      "curve": 1.4,
+      "smoothing": { "rise": 3.0, "fall": 8.0 }
+    },
+    "racing": {
+      "type": "racing",
+      "keys": { "forward": "w", "back": "s", "left": "a", "right": "d" },
+      "deadzone": 0.06,
+      "maxzone": 0.95,
+      "curve": 1.6,
+      "smoothing": { "rise": 2.5, "fall": 5.0 },
+      "trigger_smoothing": { "rise": 2.0, "fall": 8.0 }
+    }
+  },
+
+  "games": {
+    "GTA5.exe": "onfoot",
+    "GTA5_Enhanced.exe": "onfoot",
+    "Cyberpunk2077.exe": "onfoot",
+    "RDR2.exe": "onfoot",
+    "ForzaHorizon5.exe": "racing",
+    "ForzaHorizon4.exe": "racing",
+    "acs.exe": "racing",
+    "BeamNG.drive.x64.exe": "racing",
+    "NFSUnbound.exe": "racing"
+  },
+
+  "games_linux": {
+    "steam_app_271590": "onfoot",
+    "steam_app_3240220": "onfoot",
+    "steam_app_1091500": "onfoot",
+    "steam_app_1174180": "onfoot",
+    "steam_app_1551360": "racing",
+    "steam_app_1293830": "racing",
+    "steam_app_244210": "racing",
+    "beamng": "racing"
+  }
+}
